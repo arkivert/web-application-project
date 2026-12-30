@@ -11,7 +11,7 @@ Dette er et teknisk oppsettsnotat, ikke studentenes arkitekturbegrunnelse til ra
 | Starter | Offisiell minimal starter v1.7.3, opprettet med `npx --yes create-rwsdk@3.1.3 app` |
 | Kjøring | Node 24.19.0, npm 11.17.0. Samme versjoner i CI; bare én låsefil, `app/package-lock.json` |
 | App | RedwoodSDK 1.7.3, React 19.2.8 og Vite 8.2.2. Vite følger Redwood, ingen separat Vite-app |
-| Typer | TypeScript 6.0.3, strict. Starterens TypeScript 7 ble erstattet fordi typescript-eslint 8.70 støtter TypeScript under 6.1 |
+| Typer | TypeScript 7.1.2 (`@typescript/native`), strict, kjører typekontrollen. TypeScript 6 (`@typescript/typescript6`, installert som `typescript`) brukes bare av ESLint, fordi typescript-eslint krever TypeScript under 6.1. Endret 30.12.2026 (#327) |
 | Worker | Cloudflare Vite-plugin 1.56.0, Wrangler 4.135.0, lokal workerd-runtime |
 | Database | Drizzle ORM 0.45.2, Drizzle Kit 0.31.10, lokal D1-binding `DB` |
 | Kvalitet | ESLint, Vitest 5.0.1 med V8-dekning, Playwright 1.63.0 med Chromium |
